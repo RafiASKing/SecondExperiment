@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HSR Stellar Warp Simulator</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <h1>HSR Stellar Warp Simulator</h1>
+      <div class="currency">
+        <div class="currency-item"><span class="icon">💎</span> <span id="jade">—</span></div>
+        <div class="currency-item"><span class="icon">🎫</span> <span id="pass">—</span></div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="banners">
+        <button class="banner-btn" data-banner="character_event">Character Event</button>
+        <button class="banner-btn" data-banner="light_cone_event">Light Cone Event</button>
+        <button class="banner-btn" data-banner="standard">Stellar Warp</button>
+
+        <div class="pity">
+          <div>5★ Pity: <span id="pity5">0</span></div>
+          <div>4★ Pity: <span id="pity4">0</span></div>
+          <div>Guarantee: <span id="guarantee">No</span></div>
+        </div>
+
+        <div class="history-toggle">
+          <button id="openHistory">Riwayat</button>
+        </div>
+      </aside>
+
+      <section class="banner-view">
+        <div class="featured">
+          <img id="featuredImage" alt="Featured" />
+          <div id="featuredText"></div>
+        </div>
+
+        <div class="warp-controls">
+          <button id="warp1">Warp x1</button>
+          <button id="warp10" class="primary">Warp x10</button>
+        </div>
+
+        <div id="results" class="results"></div>
+      </section>
+    </main>
+
+    <div id="overlay" class="overlay hidden">
+      <div class="gate"></div>
+      <div class="skip" id="skipBtn">Lewati</div>
+    </div>
+
+    <div id="history" class="history hidden">
+      <div class="history-inner">
+        <div class="history-header">
+          <h2>Riwayat</h2>
+          <button id="closeHistory">Tutup</button>
+        </div>
+        <table>
+          <thead>
+            <tr><th>Waktu</th><th>Item</th><th>Kelangkaan</th></tr>
+          </thead>
+          <tbody id="historyBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

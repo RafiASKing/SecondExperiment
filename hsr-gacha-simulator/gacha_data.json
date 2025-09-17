@@ -1,0 +1,35 @@
+{
+  "character_event_banner": {
+    "featured_5_star": "Acheron",
+    "featured_4_stars": ["Pela", "Dan Heng", "Serval"]
+  },
+  "light_cone_event_banner": {
+    "featured_5_star": "Along the Passing Shore",
+    "featured_4_stars": ["Pelagic Riptide", "Swordplay", "The Seriousness of Breakfast"]
+  },
+  "standard_banner_5_stars": [
+    "Bronya", "Welt", "Clara", "Himeko", "Gepard", "Bailu", "Yanqing"
+  ],
+  "standard_banner_4_stars": [
+    "Arlan", "Asta", "Hook", "Natasha", "Pela", "Sampo", "Serval", "Sushang", "Tingyun", "Qingque", "Dan Heng"
+  ],
+  "standard_banner_3_stars": [
+    "Three-Star Light Cone A", "Three-Star Light Cone B", "Three-Star Light Cone C"
+  ],
+  "all_items": [
+    {"name": "Acheron", "rarity": 5, "type": "character", "image": "/static/images/characters/acheron.png"},
+    {"name": "Bronya", "rarity": 5, "type": "character", "image": "/static/images/characters/bronya.png"},
+    {"name": "Welt", "rarity": 5, "type": "character", "image": "/static/images/characters/welt.png"},
+    {"name": "Along the Passing Shore", "rarity": 5, "type": "light_cone", "image": "/static/images/lightcones/along_the_passing_shore.png"},
+
+    {"name": "Pela", "rarity": 4, "type": "character", "image": "/static/images/characters/pela.png"},
+    {"name": "Dan Heng", "rarity": 4, "type": "character", "image": "/static/images/characters/danheng.png"},
+    {"name": "Serval", "rarity": 4, "type": "character", "image": "/static/images/characters/serval.png"},
+    {"name": "Swordplay", "rarity": 4, "type": "light_cone", "image": "/static/images/lightcones/swordplay.png"},
+    {"name": "The Seriousness of Breakfast", "rarity": 4, "type": "light_cone", "image": "/static/images/lightcones/seriousness_of_breakfast.png"},
+
+    {"name": "Three-Star Light Cone A", "rarity": 3, "type": "light_cone", "image": "/static/images/lightcones/3_a.png"},
+    {"name": "Three-Star Light Cone B", "rarity": 3, "type": "light_cone", "image": "/static/images/lightcones/3_b.png"},
+    {"name": "Three-Star Light Cone C", "rarity": 3, "type": "light_cone", "image": "/static/images/lightcones/3_c.png"}
+  ]
+}
